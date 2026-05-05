@@ -1,0 +1,45 @@
+{
+  "name": "starter-node-mcp",
+  "version": "1.0.0",
+  "description": "Minimal MCP server template in TypeScript using the official SDK.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "starter-node-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xelitesystem/claude-mcp-starter.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "anthropic",
+    "starter",
+    "template"
+  ],
+  "author": "0xelitesystem"
+}

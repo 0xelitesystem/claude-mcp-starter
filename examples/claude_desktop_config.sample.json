@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "starter-node": {
+      "command": "node",
+      "args": [
+        "/REPLACE/WITH/ABSOLUTE/PATH/TO/node-server/dist/index.js"
+      ]
+    },
+    "starter-python": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/REPLACE/WITH/ABSOLUTE/PATH/TO/python-server",
+        "run",
+        "python",
+        "server.py"
+      ]
+    }
+  }
+}
