@@ -19,9 +19,9 @@ This repo gives you a working server template you can adapt without reading the 
 
 Both implementations expose the same three reference tools so you can compare patterns side-by-side:
 
-1. `echo` — minimal sanity check; takes a string, returns it.
-2. `current_time` — no-input tool; returns the current ISO 8601 timestamp.
-3. `word_count` — string input, structured output (chars, words, lines).
+1. `echo`, minimal sanity check; takes a string, returns it.
+2. `current_time`, no-input tool; returns the current ISO 8601 timestamp.
+3. `word_count`, string input, structured output (chars, words, lines).
 
 The point of these tools is not to be useful. The point is to demonstrate the three input/output shapes you will encounter when writing real tools: pure input, no input, structured output.
 
@@ -52,9 +52,9 @@ MIT. See [LICENSE](LICENSE).
 
 ## Related
 
-- [prompt-templates](https://github.com/0xelitesystem/prompt-templates) — production prompts targeting LLM failure modes
-- [claude-skills-templates](https://github.com/0xelitesystem/claude-skills-templates) — five reference Claude Skill patterns
-- [byok-patterns](https://github.com/0xelitesystem/byok-patterns) — BYOK reference implementations
-- [claude-eval-harness](https://github.com/0xelitesystem/claude-eval-harness) — compare Claude models side-by-side
-- [prompt-cost-calculator](https://github.com/0xelitesystem/prompt-cost-calculator) — estimate token cost across providers
-- [readme-slop-checker](https://github.com/0xelitesystem/readme-slop-checker) — audit a README for AI cliches
+- [prompt-templates](https://github.com/0xelitesystem/prompt-templates), production prompts targeting LLM failure modes
+- [claude-skills-templates](https://github.com/0xelitesystem/claude-skills-templates), five reference Claude Skill patterns
+- [byok-patterns](https://github.com/0xelitesystem/byok-patterns), BYOK reference implementations
+- [claude-eval-harness](https://github.com/0xelitesystem/claude-eval-harness), compare Claude models side-by-side
+- [prompt-cost-calculator](https://github.com/0xelitesystem/prompt-cost-calculator), estimate token cost across providers
+- [readme-slop-checker](https://github.com/0xelitesystem/readme-slop-checker), audit a README for AI cliches
