@@ -46,6 +46,10 @@ Most MCP server examples on GitHub fall into one of two failure modes:
 
 This repo is the middle path: small enough to read in 10 minutes, complete enough to be a real starting point.
 
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
