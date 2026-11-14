@@ -1,4 +1,6 @@
-# claude-mcp-starter
+# mcp-server-minimal-templates
+
+Formerly claude-mcp-starter. The old repository address redirects here.
 
 Bare-minimum [Model Context Protocol](https://modelcontextprotocol.io) server templates. Two equivalent implementations: one in Node/TypeScript, one in Python. Pick the one that matches your stack, copy the folder, edit the tools, ship.
 

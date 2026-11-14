@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/0xelitesystem/claude-mcp-starter"
+Repository = "https://github.com/0xelitesystem/mcp-server-minimal-templates"
 
 [build-system]
 requires = ["hatchling"]
