@@ -60,9 +60,9 @@ Independent project. Not affiliated with, endorsed by, or sponsored by Anthropic
 
 ## Related
 
-- [prompt-templates](https://github.com/0xelitesystem/prompt-templates), production prompts targeting LLM failure modes
+- [failure-mode-prompts](https://github.com/0xelitesystem/failure-mode-prompts), production prompts targeting LLM failure modes
 - [claude-skills-templates](https://github.com/0xelitesystem/claude-skills-templates), five reference Claude Skill patterns
 - [byok-patterns](https://github.com/0xelitesystem/byok-patterns), BYOK reference implementations
 - [claude-eval-harness](https://github.com/0xelitesystem/claude-eval-harness), compare Claude models side-by-side
-- [prompt-cost-calculator](https://github.com/0xelitesystem/prompt-cost-calculator), estimate token cost across providers
+- [prompt-cost-across-models](https://github.com/0xelitesystem/prompt-cost-across-models), estimate token cost across providers
 - [readme-slop-checker](https://github.com/0xelitesystem/readme-slop-checker), audit a README for AI cliches
